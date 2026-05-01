@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background-color: #000;
+    color: #fff;
+  }
+
+  input[type="date"]::-webkit-calendar-picker-indicator,
+  input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+    filter: invert(1) opacity(0.4);
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .input-dark {
+    @apply w-full bg-[#1a1a2a] border border-white/10 rounded-xl px-4 py-3 text-white text-sm
+           placeholder-gray-600 focus:outline-none focus:border-[#EFFF00]/40 focus:bg-[#1e1e30]
+           transition-all duration-150;
+  }
+}
