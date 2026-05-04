@@ -2,7 +2,6 @@ import { defineStore } from 'pinia'
 import { ref, computed } from 'vue'
 import { authService } from '../services/api'
 
-// Lê de localStorage (lembrar) ou sessionStorage (sessão apenas)
 function readStorage(key) {
   return localStorage.getItem(key) || sessionStorage.getItem(key)
 }
